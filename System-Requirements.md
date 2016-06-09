@@ -17,5 +17,5 @@ sudo apt-get install libyaml
 ## FreeBSD 10
 
 ```
-pkg install -y curl git bash perl5 libyaml
+pkg install -y curl git bash perl5 pcre libyaml
 ```
