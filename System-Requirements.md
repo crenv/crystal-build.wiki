@@ -1,9 +1,21 @@
 # System Requirements
-## Mac OS X
+## Generic
+- Bash
+- Curl or Wget
+- Git
 - Perl 5.10 or lator
+- LibYAML
+
+## Mac OS X
 - [Homebrew](http://brew.sh/)
 
 ## Ubuntu
-- Perl 5.10 or lator
-- LibYAML
-  - `sudo apt-get install libyaml`
+```
+sudo apt-get install libyaml
+```
+
+## FreeBSD 10
+
+```
+pkg install -y curl git bash perl5 libyaml
+```
