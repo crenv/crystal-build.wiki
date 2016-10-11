@@ -11,7 +11,7 @@
 
 ## Ubuntu
 ```
-sudo apt-get install libyaml
+sudo apt-get -y install libyaml
 ```
 
 ## FreeBSD 10
